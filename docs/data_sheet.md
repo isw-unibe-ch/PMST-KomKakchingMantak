@@ -4,7 +4,8 @@ Data set developer(s): Susie Kanshouwa, Anja Karina Meduna, Sandra Auderset
 
 Data sheet author(s): Susie Kanshouwa, Sandra Auderset
 
-Others who contributed to this document: Karung Hoineikham Kom, Karoung Chongneishin Kom, Mangte Ngir Hitler Kom
+Others who contributed to this document: Karung Hoineikham Kom, Karoung Chongneishin Kom, Mangte Ngir Hitler Kom, Mangte Rimthang Kom
+
 
 
 # Motivation
@@ -23,6 +24,7 @@ The data set was created by a team of researchers at the Department of Linguisti
 This work is funded by SNSF (Swiss National Science Foundation) Grant 10000946 to Linda Konnerth at the University of Bern.
 
 
+
 # Composition
 
 This Paralex data set documents paradigms of inflected verb forms as well as pronouns.
@@ -35,43 +37,38 @@ For Kakching Mantak, it is a version of the community orthography used by speake
 
 **How many instances are there in total?**
 
-* Number of inflected forms: 294
-* Number of unique inflected forms: 105
+* Number of inflected forms: 362
+* Number of unique inflected forms: 129
 * Number of unique scenarios (person, number, TAM, polarity combinations): 163
 * Number of inflected forms per paradigm and subparadigm:
 
-|paradigm |variants_tag            |analysis_tag |overabundance_tag |  n|
-|:--------|:-----------------------|:------------|:-----------------|--:|
-|pron     |unspecified             |             |                  |  7|
-|fut.aff  |dialect_var             |             |                  |  3|
-|fut.aff  |sociolect_var           |fusion       |                  |  1|
-|fut.aff  |sociolect_var           |             |optional_sap_o    |  5|
-|fut.aff  |sociolect_var           |             |                  |  8|
-|fut.aff  |unspecified             |             |optional_sap_o    |  1|
-|fut.aff  |unspecified             |             |optional_third    |  1|
-|fut.aff  |unspecified             |             |                  | 45|
-|fut.neg  |formal                  |             |                  | 23|
-|fut.neg  |informal                |fusion       |                  | 23|
-|fut.neg  |sociolect_var           |fusion       |optional_sap_o    |  2|
-|fut.neg  |sociolect_var           |             |optional_sap_o    |  4|
-|fut.neg  |sociolect_var           |             |                  |  1|
-|fut.neg  |unspecified             |             |                  | 16|
-|nfut.aff |sociolect_var           |fusion       |optional_sap_o    |  7|
-|nfut.aff |sociolect_var           |fusion       |                  |  3|
-|nfut.aff |sociolect_var           |             |optional_sap_o    |  2|
-|nfut.aff |sociolect_var           |             |                  | 18|
-|nfut.aff |unspecified             |             |optional_sap_o    |  2|
-|nfut.aff |unspecified             |             |optional_third    |  2|
-|nfut.aff |unspecified             |             |                  | 38|
-|nfut.neg |formal                  |             |optional_sap_o    |  1|
-|nfut.neg |formal                  |             |                  | 20|
-|nfut.neg |informal                |fusion       |                  | 23|
-|nfut.neg |informal; sociolect_var |fusion       |                  |  7|
-|nfut.neg |sociolect_var           |fusion       |optional_sap_o    |  5|
-|nfut.neg |sociolect_var           |             |optional_sap_o    |  4|
-|nfut.neg |sociolect_var           |             |                  |  1|
-|nfut.neg |unspecified             |fusion       |                  |  2|
-|nfut.neg |unspecified             |             |                  | 19|
+|paradigm |variants_tag            |analysis_tag |paradigm_tag |overabundance_tag |  n|
+|:--------|:-----------------------|:------------|:------------|:-----------------|--:|
+|pron     |unspecified             |             |             |                  |  7|
+|fut.aff  |dialect_var             |             |te_fut       |optional_third    |  7|
+|fut.aff  |dialect_var             |             |te_fut       |                  | 69|
+|fut.aff  |dialect_var             |             |             |                  |  2|
+|fut.aff  |dialect_var, formal     |             |te_fut       |                  |  1|
+|fut.aff  |dialect_var, informal   |             |te_fut       |optional_third    |  1|
+|fut.aff  |formal                  |             |             |                  |  8|
+|fut.aff  |informal                |             |             |optional_third    |  8|
+|fut.aff  |sociolect_var           |fusion       |             |                  |  1|
+|fut.aff  |sociolect_var           |             |             |                  | 14|
+|fut.aff  |unspecified             |             |             |                  | 31|
+|fut.neg  |formal                  |             |             |                  | 23|
+|fut.neg  |formal, sociolect_var   |             |             |                  |  1|
+|fut.neg  |informal, sociolect_var |fusion       |             |                  | 24|
+|fut.neg  |unspecified             |             |             |                  | 16|
+|nfut.aff |dialect_var             |             |             |                  |  1|
+|nfut.aff |sociolect_var           |fusion       |             |                  | 11|
+|nfut.aff |sociolect_var           |             |             |                  | 14|
+|nfut.aff |unspecified             |             |             |                  | 40|
+|nfut.neg |formal                  |             |             |                  | 23|
+|nfut.neg |formal, sociolect_var   |             |             |                  |  1|
+|nfut.neg |informal                |fusion       |             |                  | 18|
+|nfut.neg |informal, sociolect_var |fusion       |             |                  | 25|
+|nfut.neg |unspecified             |             |             |                  | 16|
+
 
 
 **Language varieties**
@@ -82,7 +79,7 @@ For Kakching Mantak, it is a version of the community orthography used by speake
 
 **Does the data pertain to specific dialects, geographical locations, genre, etc?**
 
-The data was collected from Kakching Mantak village. There are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Kakching Mantak belongs to the Mantak variety.
+The data was collected from Kakching Mantak village. According to Kom 2009, there are six regional varieties in Kom: Mongtung variety, Sinamkom variety, Moirang variety, Mantak variety, Sagang variety, and Tonsen variety. Kakching Mantak belongs to the Mantak variety.
 
 **Does the data set contain all possible instances or is it a sample (not necessarily random) of instances from a larger set?**
 
@@ -110,6 +107,7 @@ The data set pertains to small or indigenous language communities, namely those 
 The data are published here with the consent of the community.
 
 
+
 # Collection process
 
 **What is provenance for each table (lexemes, cells, forms, frequencies, sounds, features), as well as for segmentation marks if any? Are any information derived from other data sets?**
@@ -128,7 +126,7 @@ Design principles and theoretical choices implemented for this data set are expl
 
 Susie Kanshouwa: linguist specializing in South-Central Trans-Himalayan languages, currently working on a documentation project of the Kom language and its varieties
 
-Karung Hoineikham Kom, Karoung Chongneishin Kom, Mangte Ngir Hitler Kom: native speakers (language consultants)
+Karung Hoineikham Kom, Karoung Chongneishin Kom, Mangte Ngir Hitler Kom, Mangte Rimthang Kom: native speakers (language consultants)
 
 **Who was involved in the data collection process (for example, students, crowdworkers, contractors) and how were they compensated (for example, how much were crowdworkers paid)?**
 
@@ -137,6 +135,7 @@ Only the contributors listed at the beginning of this file.
 **Over what timeframe was the data collected?**
 
 The data was collected predominantly between November 2025 and February 2026.
+
 
 
 # Preprocessing/cleaning/labeling
@@ -167,6 +166,7 @@ Yes (not publicly available yet).
 The data was prepared for Paralex with the open source software R using RStudio.
 
 
+
 # Uses
 
 **Has the data set been used for any published work already?**
@@ -182,6 +182,7 @@ It can be used for descriptive and comparative analyses.
 No.
 
 
+
 # Distribution
 
 **Will the data set be distributed to third parties outside of the entity (for example, company, institution, organization) on behalf of which the data set was created?**
@@ -195,6 +196,7 @@ The data set is available on GitHub at https://github.com/isw-unibe-ch.
 **Will the data set be distributed under a copyright or other intellectual property (IP) license, and/or under applicable terms of use (ToU)?**
 
 The data set is distributed under a CC-BY-SA 4.0 license.
+
 
 
 # Maintenance
